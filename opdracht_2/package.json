@@ -1,0 +1,23 @@
+{
+  "name": "remote-controller",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/irisxg/Remote-controller#readme",
+  "bugs": {
+    "url": "https://github.com/irisxg/Remote-controller/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/irisxg/Remote-controller.git"
+  },
+  "license": "ISC",
+  "author": "iris",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
